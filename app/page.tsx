@@ -22,24 +22,26 @@ export default function Home() {
       >
         Skip to content
       </a>
-      <a
-        href={LINKS.release}
-        className="group block bg-white pb-3 text-[15px] text-page"
-      >
-        <span className="frame flex h-[52px] items-center gap-3 px-6 md:h-16 md:px-[30px]">
-          <strong className="font-[510]">takt {VERSION} is out</strong>
-          <span className="hidden text-[#62666d] sm:inline">
-            The first release, for Windows, macOS and Linux.
+      <aside aria-label="Announcement">
+        <a
+          href={LINKS.release}
+          className="group block bg-white pb-3 text-[15px] text-page"
+        >
+          <span className="frame flex h-[52px] items-center gap-3 px-6 md:h-16 md:px-[30px]">
+            <strong className="font-[510]">takt {VERSION} is out</strong>
+            <span className="hidden text-[#62666d] sm:inline">
+              The first release, for Windows, macOS and Linux.
+            </span>
+            <span className="ml-auto flex items-center gap-2 font-[450]">
+              Release notes
+              <ArrowRight
+                className="size-3.5 transition-transform duration-200 group-hover:translate-x-0.5"
+                aria-hidden
+              />
+            </span>
           </span>
-          <span className="ml-auto flex items-center gap-2 font-[450]">
-            Release notes
-            <ArrowRight
-              className="size-3.5 transition-transform duration-200 group-hover:translate-x-0.5"
-              aria-hidden
-            />
-          </span>
-        </span>
-      </a>
+        </a>
+      </aside>
       <div className="-mt-3 rounded-t-xl bg-page">
         <Header />
         <main id="main">

@@ -62,7 +62,7 @@ export function ArrowLink({
 /** A key cap in the size the app shows them. */
 export function Kbd({ children }: { children: ReactNode }) {
   return (
-    <kbd className="inline-flex h-[18px] min-w-[18px] items-center justify-center rounded-[4px] border border-white/10 bg-white/5 px-1 font-mono text-[10px] font-medium text-muted">
+    <kbd className="inline-flex h-[18px] min-w-[18px] items-center justify-center rounded-[4px] border border-white/10 bg-white/5 px-1 font-mono text-[10px] font-medium text-soft">
       {children}
     </kbd>
   );

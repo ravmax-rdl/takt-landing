@@ -188,7 +188,7 @@ export function WeekGrid({
             ))}
             {showsToday && (
               <span
-                className="absolute right-2.5 -translate-y-1/2 bg-t-surface py-0.5 font-medium text-t-danger brightness-125"
+                className="absolute right-2.5 -translate-y-1/2 bg-t-surface py-0.5 font-medium text-t-danger brightness-150"
                 style={{ top: (NOW / 60) * hour }}
               >
                 {clock(NOW)}
