@@ -97,17 +97,17 @@ export function readLine(line: string): Draft {
   const free = (start: number, end: number) =>
     tokens.every((t) => end <= t.start || start >= t.end);
 
-  /** Takes the first match nothing else has taken; `use` may turn it down. */
+  /** Takes the first match nothing else has taken; `accept` may turn it down. */
   const take = (
     kind: TokenKind,
     source: string,
-    use: (m: RegExpExecArray) => boolean,
+    accept: (m: RegExpExecArray) => boolean,
     boundary = "(?!\\w)",
   ) => {
     const re = new RegExp(`(?<![\\w/#!])${source}${boundary}`, "gi");
     for (let m = re.exec(line); m; m = re.exec(line)) {
       const end = m.index + m[0].length;
-      if (m[0] && !quoted(m.index) && free(m.index, end) && use(m)) {
+      if (m[0] && !quoted(m.index) && free(m.index, end) && accept(m)) {
         tokens.push({ start: m.index, end, kind });
         return;
       }
