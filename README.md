@@ -29,3 +29,7 @@ Set `NEXT_PUBLIC_SITE_URL` to the public address when you build. The canonical l
 ## When takt has a new release
 
 Update `VERSION`, `DOWNLOADS` and the tag in `lib/site.ts`. File sizes come from `gh release view <tag> --repo ravmax-rdl/takt`.
+
+## License
+
+[MIT](LICENSE)
