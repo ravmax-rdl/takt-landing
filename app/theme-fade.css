@@ -1,0 +1,256 @@
+/* Typed, so a change of theme fades every colour at once. */
+@property --t-app {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0000;
+}
+@property --t-surface {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0000;
+}
+@property --t-weekend {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0000;
+}
+@property --t-raised {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0000;
+}
+@property --t-control {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0000;
+}
+@property --t-text {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0000;
+}
+@property --t-secondary {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0000;
+}
+@property --t-tertiary {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0000;
+}
+@property --t-accent {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0000;
+}
+@property --t-on-accent {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0000;
+}
+@property --t-accent-text {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0000;
+}
+@property --t-accent-subtle {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0000;
+}
+@property --t-danger {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0000;
+}
+@property --t-hover {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0000;
+}
+@property --t-selected {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0000;
+}
+@property --t-line-subtle {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0000;
+}
+@property --t-line {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0000;
+}
+@property --t-line-strong {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0000;
+}
+@property --t-personal-fill {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0000;
+}
+@property --t-personal-bar {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0000;
+}
+@property --t-personal-text {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0000;
+}
+@property --t-personal-past-fill {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0000;
+}
+@property --t-personal-past-bar {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0000;
+}
+@property --t-personal-past-text {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0000;
+}
+@property --t-family-fill {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0000;
+}
+@property --t-family-bar {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0000;
+}
+@property --t-family-text {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0000;
+}
+@property --t-family-past-fill {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0000;
+}
+@property --t-family-past-bar {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0000;
+}
+@property --t-family-past-text {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0000;
+}
+@property --t-work-fill {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0000;
+}
+@property --t-work-bar {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0000;
+}
+@property --t-work-text {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0000;
+}
+@property --t-work-past-fill {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0000;
+}
+@property --t-work-past-bar {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0000;
+}
+@property --t-work-past-text {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0000;
+}
+@property --t-birthdays-fill {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0000;
+}
+@property --t-birthdays-bar {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0000;
+}
+@property --t-birthdays-text {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0000;
+}
+@property --t-birthdays-past-fill {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0000;
+}
+@property --t-birthdays-past-bar {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0000;
+}
+@property --t-birthdays-past-text {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0000;
+}
+
+@utility theme-fade {
+  transition: --t-app 0.5s,
+    --t-surface 0.5s,
+    --t-weekend 0.5s,
+    --t-raised 0.5s,
+    --t-control 0.5s,
+    --t-text 0.5s,
+    --t-secondary 0.5s,
+    --t-tertiary 0.5s,
+    --t-accent 0.5s,
+    --t-on-accent 0.5s,
+    --t-accent-text 0.5s,
+    --t-accent-subtle 0.5s,
+    --t-danger 0.5s,
+    --t-hover 0.5s,
+    --t-selected 0.5s,
+    --t-line-subtle 0.5s,
+    --t-line 0.5s,
+    --t-line-strong 0.5s,
+    --t-personal-fill 0.5s,
+    --t-personal-bar 0.5s,
+    --t-personal-text 0.5s,
+    --t-personal-past-fill 0.5s,
+    --t-personal-past-bar 0.5s,
+    --t-personal-past-text 0.5s,
+    --t-family-fill 0.5s,
+    --t-family-bar 0.5s,
+    --t-family-text 0.5s,
+    --t-family-past-fill 0.5s,
+    --t-family-past-bar 0.5s,
+    --t-family-past-text 0.5s,
+    --t-work-fill 0.5s,
+    --t-work-bar 0.5s,
+    --t-work-text 0.5s,
+    --t-work-past-fill 0.5s,
+    --t-work-past-bar 0.5s,
+    --t-work-past-text 0.5s,
+    --t-birthdays-fill 0.5s,
+    --t-birthdays-bar 0.5s,
+    --t-birthdays-text 0.5s,
+    --t-birthdays-past-fill 0.5s,
+    --t-birthdays-past-bar 0.5s,
+    --t-birthdays-past-text 0.5s;
+}
