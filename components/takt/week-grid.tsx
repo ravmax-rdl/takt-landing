@@ -188,7 +188,7 @@ export function WeekGrid({
             ))}
             {showsToday && (
               <span
-                className="absolute right-2.5 -translate-y-1/2 bg-t-surface py-0.5 font-medium text-t-danger brightness-150"
+                className="absolute right-2.5 -translate-y-1/2 bg-t-surface py-0.5 font-medium text-[color-mix(in_oklab,var(--t-danger)_75%,var(--t-text))]"
                 style={{ top: (NOW / 60) * hour }}
               >
                 {clock(NOW)}
