@@ -29,7 +29,7 @@ const theme = (name: string, base: number, accent: number): ThemeSpec => ({
   contrast: 50,
 });
 
-/** The eleven themes takt 0.1.0 comes with. */
+/** The eleven themes takt comes with. */
 export const THEMES: ThemeSpec[] = [
   theme("takt Dark", 0x1b1b1d, 0x5e6ad2),
   theme("Black", 0x0d0d0f, 0x5e6ad2),

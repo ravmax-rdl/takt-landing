@@ -30,7 +30,7 @@ export default function Home() {
           <span className="frame flex h-[52px] items-center gap-3 px-6 md:h-16 md:px-[30px]">
             <strong className="font-[510]">takt {VERSION} is out</strong>
             <span className="hidden text-[#62666d] sm:inline">
-              The first release, for Windows, macOS and Linux.
+              Tasks can now sit at a time on the calendar.
             </span>
             <span className="ml-auto flex items-center gap-2 font-[450]">
               Release notes

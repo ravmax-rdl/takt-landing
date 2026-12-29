@@ -1,6 +1,6 @@
 "use client";
 
-import { ChartColumn, CircleStop, Play, Plus, Sparkles, Timer, X } from "lucide-react";
+import { ChartColumn, Check, CircleStop, Play, Plus, Sparkles, Timer, X } from "lucide-react";
 import {
   AnimatePresence,
   motion,
@@ -163,6 +163,32 @@ const PROPOSALS = [
   { start: 835, minutes: 30, title: "Book the hotel" },
 ];
 
+/** A task dropped on an hour: no length, and ticked off where it is. */
+function TimedTask({ start, title }: { start: number; title: string }) {
+  const [done, setDone] = useState(false);
+  return (
+    <button
+      type="button"
+      role="checkbox"
+      aria-checked={done}
+      onClick={() => setDone(!done)}
+      style={{ top: y(start) + 1 }}
+      className="absolute inset-x-px flex h-[19px] items-center gap-1.5 rounded-[5px] border border-t-line-strong bg-t-surface px-[5px] text-left text-[12px] font-medium transition-colors after:absolute after:-inset-y-1 after:inset-x-0 hover:border-t-accent"
+    >
+      <span
+        className={`grid size-3 shrink-0 place-items-center rounded-full border ${
+          done ? "border-t-accent bg-t-accent text-t-on-accent" : "border-t-tertiary"
+        }`}
+      >
+        {done && <Check className="size-2" strokeWidth={4} aria-hidden />}
+      </span>
+      <span className={`truncate ${done ? "text-t-tertiary line-through" : ""}`}>
+        {title}, {clock(start)}
+      </span>
+    </button>
+  );
+}
+
 function PlanFigure() {
   const [left, setLeft] = useState(PROPOSALS);
   const [added, setAdded] = useState(false);
@@ -177,6 +203,7 @@ function PlanFigure() {
         {BUSY.map((event) => (
           <Block key={event.title} {...event} calendar="work" />
         ))}
+        <TimedTask start={900} title="Call the dentist" />
         <AnimatePresence>
           {left.map((task, i) => (
             <motion.div
@@ -464,7 +491,7 @@ export function Planning() {
         >
           <Cell
             name="Plan my day"
-            text="takt puts your open tasks into the gaps. Move one or leave it out, then add the rest at once."
+            text="takt puts your open tasks into the gaps. Drag one to an hour yourself and it stays a task."
             href={LINKS.docs("planning-and-free-time")}
           >
             <PlanFigure />
