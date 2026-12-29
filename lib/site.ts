@@ -1,15 +1,16 @@
+/** The release the page offers. The links below follow it; the sizes do not. */
+export const VERSION = "0.2.0";
+
 const REPO = "https://github.com/ravmax-rdl/takt";
-const FILES = `${REPO}/releases/download/v0.1.0`;
+const FILES = `${REPO}/releases/download/v${VERSION}`;
 
 export const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
 
-export const VERSION = "0.1.0";
-
 export const LINKS = {
   repo: REPO,
   issues: `${REPO}/issues`,
-  release: `${REPO}/releases/tag/v0.1.0`,
+  release: `${REPO}/releases/tag/v${VERSION}`,
   changelog: `${REPO}/blob/main/CHANGELOG.md`,
   license: `${REPO}/blob/main/LICENSE`,
   gpui: "https://github.com/longbridge/gpui-kit",
