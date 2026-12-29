@@ -4,8 +4,12 @@ export const VERSION = "0.2.0";
 const REPO = "https://github.com/ravmax-rdl/takt";
 const FILES = `${REPO}/releases/download/v${VERSION}`;
 
+/** Where the page lives, for the canonical link and the share image. */
 export const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
+  process.env.NEXT_PUBLIC_SITE_URL ||
+  (process.env.NODE_ENV === "production"
+    ? "https://takt.ravmax.xyz"
+    : "http://localhost:3000");
 
 export const LINKS = {
   repo: REPO,
