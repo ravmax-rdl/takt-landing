@@ -7,19 +7,19 @@ const POINTS = [
     title: "A copy on your disk",
     text: "Events are read from a local cache, so the week is there the moment takt opens, online or not. Suggestions and insights are worked out from it on your machine.",
     link: "Where files are kept",
-    href: LINKS.docs("where-takt-keeps-its-files"),
+    href: LINKS.docs("files"),
   },
   {
     title: "Sign-ins in the keychain",
     text: "Each account’s token is kept by the operating system: the Windows Credential Manager, the macOS Keychain, or the Secret Service on Linux.",
     link: "How sign-in works",
-    href: LINKS.docs("setting-up-google-access"),
+    href: LINKS.docs("google-access"),
   },
   {
     title: "Your own Google client",
     text: "takt has no server and no account of its own. You make an OAuth client once, and the app speaks to Google directly with it.",
     link: "Set up access",
-    href: LINKS.docs("setting-up-google-access"),
+    href: LINKS.docs("google-access"),
   },
 ];
 

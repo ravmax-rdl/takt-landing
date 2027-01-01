@@ -62,8 +62,8 @@ export function Hero() {
         </p>
         <div className="mt-8 flex animate-rise flex-wrap items-center gap-3 [--rise:8px] [animation-delay:140ms]">
           <ButtonLink href="#download">Download</ButtonLink>
-          <ButtonLink tone="dark" href={LINKS.repo}>
-            View on GitHub
+          <ButtonLink tone="dark" href={LINKS.docs()}>
+            Read the docs
           </ButtonLink>
           <button
             type="button"

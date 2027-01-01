@@ -108,7 +108,7 @@ export function Cell({
         {href && (
           <a
             href={href}
-            aria-label={`Read about ${name.toLowerCase()} in the README`}
+            aria-label={`Read about ${name.toLowerCase()} in the docs`}
             className="grid size-10 shrink-0 place-items-center rounded-full border border-line text-muted transition-colors hover:border-white/20 hover:text-ink"
           >
             <ArrowRight className="size-4" aria-hidden />

@@ -12,6 +12,7 @@ const NAV = [
   { label: "Keyboard", href: "#keyboard" },
   { label: "Themes", href: "#themes" },
   { label: "Privacy", href: "#privacy" },
+  { label: "Docs", href: LINKS.docs() },
   { label: "Changelog", href: LINKS.changelog },
 ];
 

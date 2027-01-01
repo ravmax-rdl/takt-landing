@@ -14,7 +14,7 @@ import { ArrowLink } from "@/components/site/ui";
 
 type Layer = "plain" | "shift" | "ctrl";
 
-/** From the table of keys in takt's README. */
+/** From the table of keys in takt's docs. */
 const ACTIONS: Record<Layer, Record<string, string>> = {
   plain: {
     "1": "Day view",
@@ -297,7 +297,7 @@ export function Keyboard() {
             <p className="text-[15px] text-muted">
               Point at a key, or press one on your own keyboard. On macOS, Ctrl is Cmd.
             </p>
-            <ArrowLink href={LINKS.docs("running")}>All shortcuts</ArrowLink>
+            <ArrowLink href={LINKS.docs("using/keyboard")}>All shortcuts</ArrowLink>
           </div>
           <div className="sr-only">
             {LAYERS.map(([id, label]) => (

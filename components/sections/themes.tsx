@@ -5,7 +5,9 @@ import { useDeferredValue, useMemo, useRef, useState } from "react";
 import { MONDAY, WEEK } from "@/components/takt/demo-week";
 import { WeekGrid } from "@/components/takt/week-grid";
 import { TaktWindow } from "@/components/takt/window";
+import { ArrowLink } from "@/components/site/ui";
 import { hex, parseHex } from "@/lib/color";
+import { LINKS } from "@/lib/site";
 import { themeVars, THEMES } from "@/lib/theme";
 
 function ColorField({
@@ -68,6 +70,9 @@ export function Themes() {
               colour from them and keeps the text readable. Eleven themes come
               built in, and yours is a few lines you can share.
             </p>
+            <ArrowLink href={LINKS.docs("appearance")} className="mt-5 w-fit">
+              Appearance
+            </ArrowLink>
             <div role="group" aria-label="Built-in themes" className="mt-8 flex flex-wrap gap-2">
               {THEMES.map((theme) => {
                 const on = spec === theme;

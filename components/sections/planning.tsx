@@ -492,7 +492,7 @@ export function Planning() {
           <Cell
             name="Plan my day"
             text="takt puts your open tasks into the gaps. Drag one to an hour yourself and it stays a task."
-            href={LINKS.docs("planning-and-free-time")}
+            href={LINKS.docs("planning/planning")}
           >
             <PlanFigure />
           </Cell>
@@ -500,7 +500,7 @@ export function Planning() {
             className="border-t border-line lg:border-t-0 lg:border-l"
             name="Time tracking"
             text="S starts a timer on an event or a task. Y puts the plan beside what happened."
-            href={LINKS.docs("tracking-time")}
+            href={LINKS.docs("planning/time")}
           >
             <TrackFigure />
           </Cell>
@@ -508,7 +508,7 @@ export function Planning() {
             className="border-t border-line lg:border-t-0 lg:border-l"
             name="Insights"
             text="Hours by day and calendar, meetings against focus, and a year of busy days."
-            href={LINKS.docs("insights")}
+            href={LINKS.docs("planning/insights")}
           >
             <InsightsFigure />
           </Cell>
