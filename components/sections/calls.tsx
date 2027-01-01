@@ -187,7 +187,7 @@ export function Calls() {
           <Cell
             name="Next up"
             text="The title bar counts down to what comes next and shows Join ten minutes before. O joins it from any view."
-            href={LINKS.docs("next-up-and-joining-calls")}
+            href={LINKS.docs("using/calls")}
           >
             <Glance />
           </Cell>
@@ -195,7 +195,7 @@ export function Calls() {
             className="border-t border-line lg:border-t-0 lg:border-l"
             name="Share free time"
             text="Press F, pick the slots you want to offer, and paste them into any message. A second time zone is optional."
-            href={LINKS.docs("planning-and-free-time")}
+            href={LINKS.docs("planning/planning")}
           >
             <FreeTime />
           </Cell>

@@ -23,7 +23,7 @@ const NOTES = [
     title: "Bring a Google OAuth client",
     text: "You need one of your own before you can sign in. Making it is free and done once.",
     link: "Follow the steps",
-    href: LINKS.docs("setting-up-google-access"),
+    href: LINKS.docs("google-access"),
   },
   {
     title: "The builds are not signed",
@@ -35,7 +35,7 @@ const NOTES = [
     title: "It is an early version",
     text: "Creating and changing events has been tested against a stand-in for Google’s servers, not the real ones yet.",
     link: "Known limits",
-    href: LINKS.docs("known-limits"),
+    href: LINKS.docs("limits"),
   },
 ];
 

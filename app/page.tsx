@@ -24,7 +24,7 @@ export default function Home() {
       </a>
       <aside aria-label="Announcement">
         <a
-          href={LINKS.release}
+          href={LINKS.changelog}
           className="group block bg-white pb-3 text-[15px] text-page"
         >
           <span className="frame flex h-[52px] items-center gap-3 px-6 md:h-16 md:px-[30px]">

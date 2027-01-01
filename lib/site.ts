@@ -3,6 +3,7 @@ export const VERSION = "0.2.1";
 
 const REPO = "https://github.com/ravmax-rdl/takt";
 const FILES = `${REPO}/releases/download/v${VERSION}`;
+const DOCS = "https://taktdocs.ravmax.xyz/docs";
 
 /** Where the page lives, for the canonical link and the share image. */
 export const SITE_URL =
@@ -15,10 +16,10 @@ export const LINKS = {
   repo: REPO,
   issues: `${REPO}/issues`,
   release: `${REPO}/releases/tag/v${VERSION}`,
-  changelog: `${REPO}/blob/main/CHANGELOG.md`,
+  changelog: `${DOCS}/changelog/`,
   license: `${REPO}/blob/main/LICENSE`,
   gpui: "https://github.com/longbridge/gpui-kit",
-  docs: (anchor: string) => `${REPO}#${anchor}`,
+  docs: (path = "") => (path ? `${DOCS}/${path}/` : `${DOCS}/`),
 };
 
 export const DOWNLOADS = [

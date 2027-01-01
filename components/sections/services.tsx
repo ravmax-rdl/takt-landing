@@ -1,4 +1,4 @@
-/** The call services takt recognises in an event, from the README. */
+/** The call services takt recognises in an event, from the docs. */
 const SERVICES = [
   "Google Meet",
   "Zoom",

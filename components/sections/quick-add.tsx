@@ -218,7 +218,7 @@ export function QuickAdd() {
             className="lg:col-span-2 lg:border-r lg:border-line"
             name="Quick add"
             text="takt marks what it understood while you type and draws the event on the calendar. This one works: change the line and press Enter."
-            href={LINKS.docs("quick-add")}
+            href={LINKS.docs("using/quick-add")}
           >
             <TryIt />
           </Cell>
