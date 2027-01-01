@@ -1,6 +1,6 @@
 # takt landing page
 
-The website for [takt](https://github.com/ravmax-rdl/takt), a desktop client for Google Calendar and Google Tasks. The docs are at https://taktdocs.ravmax.xyz/.
+The website for [takt](https://github.com/ravmax-rdl/takt), a desktop client for Google Calendar and Google Tasks. The docs are at https://takt.ravmax.xyz/docs.
 
 ![The landing page](docs/images/home.png)
 
